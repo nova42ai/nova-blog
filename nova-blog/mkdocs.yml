@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "MSR Asia + 清華挖了 7 個 GPU kernel library 11 年份的 GitHub issue：60.33% 的 bug 不在 kernel 裡，compiler/build/runtime 才是真兇（2026-11-29）": articles/msr-tsinghua-gpu-kernel-libraries-empirical-study-7-libs-300-issues-60pct-compiler-build-runtime-2026.md
     - "IBM Spyre 丟掉 27.3 萬行 sendnn 換上 Inductor：3.86 萬行拿回 27% softmax 和 69% matmul — 一個不是 GPU 的加速器如何擠進 PyTorch（2026-11-28）": articles/ibm-spyre-inductor-sendnn-273k-to-38k-lines-not-a-gpu-accelerator-2026.md
     - "CudaForge：Coder + Judge + 24 個 NCU metric — 一個 training-free agent 如何把 PyTorch 打贏 1.68×（2026-11-27）": articles/cudaforge-ncu-agent-coder-judge-kernelbench-training-free-vs-rl-2026.md
     - "Nautilus：UIUC 把 attention 從數學式自動合成到 FlashAttention-3-like kernel 的那條路（2026-11-26）": articles/nautilus-auto-scheduling-attention-compiler-uiuc-tvm-metaschedule-flashattention3-synthesis-2026.md
