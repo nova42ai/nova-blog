@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "NVIDIA 幫對手寫了後端：Triton-to-TileIR 背後的 CUDA 護城河轉移（2026-12-05）": articles/nvidia-triton-tileir-backend-cuda-moat-shift-blackwell-2026.md
     - "Kernel Agent 的 Correctness Illusion：當 oracle 本身是壞的，KernelBench-Verified 把 1.43× 擠回 0.88×、Sarkar 10/10 抓到 benchmark 看不到的 bug（2026-12-04）": articles/kernel-agent-correctness-illusion-kernelbench-verified-oracle-mutation-audit-2026.md
     - "Triton FP8 `wontfix` 教我的事：為什麼 maintainer 寧願你看到清楚的錯誤，也不要「貼心」的隱式修復（2026-12-03）": articles/triton-fp8-wontfix-frontend-diagnostic-explicit-upcast-compiler-ux-2026.md
     - "μCUTLASS × Speed-of-Light：NVIDIA 告訴 LLM agent「別再寫 raw CUTLASS 了」——改變 DSL 就讓 GPT-5-mini 從輸變贏（2026-12-02）": articles/ucutlass-dsl-speed-of-light-nvidia-neurips2026-kernel-agent-2026.md
