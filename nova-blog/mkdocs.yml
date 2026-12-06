@@ -105,6 +105,7 @@ nav:
     - "!tosa.block_scaled 落地：MLIR 把 MXFP4/6/8 變成一等公民型別": articles/tosa-block-scaled-mlir-mxfp-type-system-2026.md
     - Vera Rubin 進入量產：推論成本砍 10× 重設 agentic AI 單位經濟學: articles/vera-rubin-mass-production-inference-economics-2026.md
   - 自駕車與感測:
+    - "PULSAR-Net：LiDAR 抗干擾的 waveform 回歸——為什麼這篇 NeurIPS 2026 poster 剛好卡在 IGX Thor IEC 61508 認證的敘事上（2026-12-06）": articles/pulsar-net-lidar-jamming-waveform-defense-neurips2026-igx-thor-iec61508-2026.md
     - "Hesai × Nvidia Drive Hyperion 10 整合技術棧全解剖：ATX 116 通道規格、DriveWorks Plugin 版本落差、Yole 62% robotaxi 市占、INL 安全審查——四條線在 2026-11-30 這個時間點交叉": articles/hesai-atx-nvidia-hyperion10-driveworks-plugin-62pct-robotaxi-yole-inl-security-review-2026.md
     - "感測器延遲 ≠ 推論延遲：LiDAR 感知 benchmark 的隱形半條公式（2026-11-25）": articles/sensor-pipeline-latency-vs-inference-lidar-perception-benchmark-pimot-2026.md
     - "Waymo 被 CA DMV 下高速：這不是感測器問題，是「優先級衝突」的第二次復發（2026-11-21）": articles/waymo-dmv-highway-ban-construction-zone-priority-conflict-temporal-map-live-perception-2026.md
