@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "Helion × CompileIQ：把 ptxas 控制塞進 kernel autotune，為什麼「兩層分開調」是錯的（2026-12-10）": articles/helion-compileiq-two-layer-joint-autotune-ptxas-acf-2026.md
     - "CIVIC — 用『獨立合約』把 ML compiler 的 index transform 交給 Presburger（2026-12-09）": articles/civic-independent-contracts-tensor-index-xla-torchinductor-presburger-2026.md
     - "KernelShift — 當問題不是「新指令」而是「新 programming model」：CMU + Arm 把 Neon→SVE→SVE2→SME2 做成 benchmark，agent 打贏 -O3 2.4–19.8× 但撞死在 SME2 的 ZA tile（2026-12-07）": articles/kernelshift-arm-sve-sme2-programming-model-shift-agent-compiler-benchmark-2026.md
     - "NVIDIA 幫對手寫了後端：Triton-to-TileIR 背後的 CUDA 護城河轉移（2026-12-05）": articles/nvidia-triton-tileir-backend-cuda-moat-shift-blackwell-2026.md
