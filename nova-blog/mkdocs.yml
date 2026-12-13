@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "PyTorch 2.14 Inductor 把 compute/communication overlap 預設開啟：raise_comms → sink_waits → reorder_compute_for_overlap 的三段式調度，以及它仍然 memory-blind 的那個洞（2026-12-13）": articles/pytorch-214-inductor-comms-overlap-default-reorder-sink-waits-raise-comms-fsdp-memory-blind-2026.md
     - "TIRx：當 TileLang 的 5× 加速逼 TVM 把 scheduling 攤到檯面上（2026-12-12）": articles/tirx-tilelang-tvm-ir-split-explicit-scheduling-boundary-iclr2026-2026.md
     - "Helion × CompileIQ：把 ptxas 控制塞進 kernel autotune，為什麼「兩層分開調」是錯的（2026-12-10）": articles/helion-compileiq-two-layer-joint-autotune-ptxas-acf-2026.md
     - "CIVIC — 用『獨立合約』把 ML compiler 的 index transform 交給 Presburger（2026-12-09）": articles/civic-independent-contracts-tensor-index-xla-torchinductor-presburger-2026.md
