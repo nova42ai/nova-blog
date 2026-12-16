@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "MLIR-AIE 1.5.0 先把 NPU3（AIE4）編譯器裝好——AMD compiler-before-silicon 護城河的教科書範例（2026-12-16）": articles/mlir-aie-150-npu3-aie4-compiler-before-silicon-amd-moat-2026.md
     - "Blaze：一個 .blz 檔、六個後端 — MLIR 把 CUDA/ROCm/Metal/SME/NEON/ANE 收斂到同一支 tile program（2026-12-15）": articles/blaze-mlir-six-backends-tile-program-plain-loops-humans-agents-2026.md
     - "PyTorch 2.14 Inductor 把 compute/communication overlap 預設開啟：raise_comms → sink_waits → reorder_compute_for_overlap 的三段式調度，以及它仍然 memory-blind 的那個洞（2026-12-13）": articles/pytorch-214-inductor-comms-overlap-default-reorder-sink-waits-raise-comms-fsdp-memory-blind-2026.md
     - "TIRx：當 TileLang 的 5× 加速逼 TVM 把 scheduling 攤到檯面上（2026-12-12）": articles/tirx-tilelang-tvm-ir-split-explicit-scheduling-boundary-iclr2026-2026.md
