@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "Symbolic BB Profiling（OOPSLA 2026）：ML cost model 的第二條路，為什麼 15093× 不是標題黨（2026-12-19）": articles/symbolic-bb-profiling-ml-kernels-oopsla2026-cost-model-two-schools-2026.md
     - "Triton 3.9.0 把 memory ordering 從 kernel 作者搬進 compiler ── barrier insertion 升格為獨立 pass、acquire/release 自動插 CTA barrier、Hopper 改用 CUDA 13 ptxas（2026-12-17）": articles/triton-390-barrier-insertion-pass-cta-atomic-ordering-ptxas-cuda13-2026.md
     - "MLIR-AIE 1.5.0 先把 NPU3（AIE4）編譯器裝好——AMD compiler-before-silicon 護城河的教科書範例（2026-12-16）": articles/mlir-aie-150-npu3-aie4-compiler-before-silicon-amd-moat-2026.md
     - "Blaze：一個 .blz 檔、六個後端 — MLIR 把 CUDA/ROCm/Metal/SME/NEON/ANE 收斂到同一支 tile program（2026-12-15）": articles/blaze-mlir-six-backends-tile-program-plain-loops-humans-agents-2026.md
