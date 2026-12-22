@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "Meta 的 AMD MI350X 論文是 CUDA moat 的收據：Inductor 要加幾張非正方 tile、把 VGPR spill threshold 從 16 推到 32、以及 waves_per_eu 這張沒人想碰的旋鈕（2026-12-22）": articles/meta-mi350x-inductor-amd-tile-vgpr-waves-per-eu-cuda-moat-receipt-2026.md
     - "TauLang：把 cycle 寫進語言裡——PKU+THU 給靜態排程加速器的 compiler-correctness 答案（2026-12-20）": articles/taulang-explicit-time-static-scheduled-accelerator-cycle-ilp-pku-thu-2026.md
     - "Symbolic BB Profiling（OOPSLA 2026）：ML cost model 的第二條路，為什麼 15093× 不是標題黨（2026-12-19）": articles/symbolic-bb-profiling-ml-kernels-oopsla2026-cost-model-two-schools-2026.md
     - "Triton 3.9.0 把 memory ordering 從 kernel 作者搬進 compiler ── barrier insertion 升格為獨立 pass、acquire/release 自動插 CTA barrier、Hopper 改用 CUDA 13 ptxas（2026-12-17）": articles/triton-390-barrier-insertion-pass-cta-atomic-ordering-ptxas-cuda13-2026.md
