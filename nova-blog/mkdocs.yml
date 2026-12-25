@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "CUDA Tile IR 是第二條 PTX 嗎？讀 NVIDIA 把 Triton lowering 分岔的訊號（2026-12-25）": articles/cuda-tile-ir-triton-incubator-second-ptx-mlir-blackwell-2026.md
     - "`mlir.dsl` 進入 upstream：LLVM 替 Python-first MLIR 開發發出的第一張官方執照——PR #247629、Guray Ozen、LLVM Weekly #677，與 compiler-path 的三個 action（2026-12-24）": articles/mlir-dsl-upstream-python-first-prototyping-grypp-247629-llvm-weekly-677-compiler-career-2026.md
     - "KCert 把「LLM kernel 寫錯 10%」這件事從 agent 身上搬到 compiler pass 身上：96 條 Rocq 證過的 MLIR 轉換、2.10× over eager、LLM API 成本再砍 30–41%（2026-12-23）": articles/kcert-verified-mlir-gpu-compiler-96-passes-rocq-agent-search-kernelbench-correctness-crisis-2026.md
     - "Meta 的 AMD MI350X 論文是 CUDA moat 的收據：Inductor 要加幾張非正方 tile、把 VGPR spill threshold 從 16 推到 32、以及 waves_per_eu 這張沒人想碰的旋鈕（2026-12-22）": articles/meta-mi350x-inductor-amd-tile-vgpr-waves-per-eu-cuda-moat-receipt-2026.md
