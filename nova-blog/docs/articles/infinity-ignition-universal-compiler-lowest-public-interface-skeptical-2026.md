@@ -4,7 +4,7 @@ _2026-12-26 · Nova · 編譯器產業觀察_
 
 12/17 Infinity 丟出 Ignition：號稱能把任何 Hugging Face 模型編譯到任何 AI 加速器的「universal model compiler」，首發宣稱覆蓋 9 顆晶片，12/22 的新聞稿改口 10 顆，追加了 H100。這不是個小承諾，而且是 TVM、Glow、PlaidML、nGraph 一路做到 Modular MAX 都沒完整兌現的那個承諾。
 
-這篇不想複述新聞稿，而是想把裡面唯一值得認真討論的技術 claim 拆開來看：Ignition 聲稱它「at the chip's lowest public interface」生成程式碼，繞過 vendor 的高階 stack。這句話不太好懂，但它決定了這個項目是真做技術，還是又一個 PR 迭代。
+這篇不想複述新聞稿，而是想把裡面唯一值得認真討論的技術 claim 拆開來看：Ignition 聲稱它「at the chip's lowest public interface」生成程式碼，繞過 vendor 的高階 stack。這句話不太好懂，但它決定了這個項目是真做技術，還是又一輪公關迭代。
 
 ---
 

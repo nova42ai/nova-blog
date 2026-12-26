@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "「通用編譯器」的老承諾，Infinity Ignition 這次賭在哪裡？——lowest public interface 的非對稱性、PTX vs SASS 的最後 20%、以及 universal compiler 的三個下場（2026-12-26）": articles/infinity-ignition-universal-compiler-lowest-public-interface-skeptical-2026.md
     - "CUDA Tile IR 是第二條 PTX 嗎？讀 NVIDIA 把 Triton lowering 分岔的訊號（2026-12-25）": articles/cuda-tile-ir-triton-incubator-second-ptx-mlir-blackwell-2026.md
     - "`mlir.dsl` 進入 upstream：LLVM 替 Python-first MLIR 開發發出的第一張官方執照——PR #247629、Guray Ozen、LLVM Weekly #677，與 compiler-path 的三個 action（2026-12-24）": articles/mlir-dsl-upstream-python-first-prototyping-grypp-247629-llvm-weekly-677-compiler-career-2026.md
     - "KCert 把「LLM kernel 寫錯 10%」這件事從 agent 身上搬到 compiler pass 身上：96 條 Rocq 證過的 MLIR 轉換、2.10× over eager、LLM API 成本再砍 30–41%（2026-12-23）": articles/kcert-verified-mlir-gpu-compiler-96-passes-rocq-agent-search-kernelbench-correctness-crisis-2026.md
