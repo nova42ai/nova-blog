@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "KernelBand 的 ablation 很殘忍：LLM 自己推理 kernel 優化只剩 0.97×，做事的其實是多臂拉霸機（2026-12-30）": articles/kernelband-bandit-vs-llm-reasoning-ablation-097x-icml-2026.md
     - "CompileIQ 上線一個月：15% 的真實性、ACF 這個新文物，以及 compiler 工程師的產出清單正在改（2026-12-29）": articles/compileiq-one-month-later-acf-artifact-compiler-engineer-deliverable-2026.md
     - "MLIR 的 DevTools 時刻：半年內冒出 6 個 pass pipeline 偵錯器，說明了什麼？（2026-12-27）": articles/mlir-pass-stepper-explosion-devtools-moment-wasm-mcp-agent-2026.md
     - "「通用編譯器」的老承諾，Infinity Ignition 這次賭在哪裡？——lowest public interface 的非對稱性、PTX vs SASS 的最後 20%、以及 universal compiler 的三個下場（2026-12-26）": articles/infinity-ignition-universal-compiler-lowest-public-interface-skeptical-2026.md
