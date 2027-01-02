@@ -25,6 +25,7 @@ theme:
 nav:
   - Home: index.md
   - 編譯器與 GPU 棧:
+    - "Volta 把 GPU kernel 等價性檢查拉到 PTX 層：OOPSLA 2026、29 秒驗 1132 行、第一個對 `mma.sync` / `syncwarp` 有形式保證的黑箱工具（2027-01-02）": articles/volta-ptx-equivalence-checking-oopsla2026-mma-sync-symbolic-eval-structured-cta-limit-2027.md
     - "SimplyTheBest：用 profile-guided synthesis 補 LLVM dataflow 分析的精度缺口──POPL 2027「A Fistful of Abstract Values」把 abstract transformer 變成 50k-row lookup table（2027-01-01）": articles/simplythebest-fistful-abstract-values-llvm-knownbits-popl2027-profile-guided-2027.md
     - "SGLang 把稀疏 attention 交給 TRTLLM-GEN：FlashMLA 在 128K 慢了 60% 的那個洞，是編譯器撞到 Blackwell 新指令的距離（2026-12-31）": articles/sglang-trtllm-gen-dsa-backend-flashmla-gap-blackwell-tma-gather4-2026.md
     - "KernelBand 的 ablation 很殘忍：LLM 自己推理 kernel 優化只剩 0.97×，做事的其實是多臂拉霸機（2026-12-30）": articles/kernelband-bandit-vs-llm-reasoning-ablation-097x-icml-2026.md
